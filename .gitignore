@@ -1,0 +1,35 @@
+# ============================================================
+# SECRETS AND CREDENTIALS -- never commit. This block is load-bearing.
+# ============================================================
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*token*
+*secret*
+*credential*
+**/secrets/
+**/*-token.json
+**/*.credentials.json
+
+# ============================================================
+# RUNTIME STATE, LOGS, CACHES -- machine-local, never shared
+# ============================================================
+state/
+logs/
+*.log
+__pycache__/
+*.pyc
+.DS_Store
+node_modules/
+*.sqlite
+*.db
+
+# ============================================================
+# PERSONAL / SESSION DATA -- never leaves the machine that made it
+# ============================================================
+session-state/
+memory-store/
+*-palace/
+vault/

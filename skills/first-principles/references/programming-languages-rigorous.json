@@ -1,0 +1,35 @@
+{
+  "_comment": "The same claim rebuilt properly. It VALIDATES -- and the warnings it carries ARE the insight: the bold conclusion survives only as a hypothesis scoped to the functions actually mapped, with the uncovered functions named out loud.",
+  "universe": "artifacts mediating between intent-holders (human or AI) and executing machines, in commercial software development",
+  "axioms": [
+    {"id": "A1", "text": "Programming languages are interface artifacts: they exist to serve the parties using the interface", "class": "definition"},
+    {"id": "A2", "text": "Interfaces are re-derived when the parties they serve change", "class": "convention"},
+    {"id": "A3", "text": "AI agents can generate low-level code for some tasks", "class": "measured-fact", "falsifiable_by": "benchmark: agent emits correct machine code for task suites; fails on others", "quantifier": "some"},
+    {"id": "A4", "text": "AI agents will become the majority writers of software", "class": "assumption"},
+    {"id": "A5", "text": "Software artifacts must remain verifiable by parties who did not write them (buyers, auditors, courts, other agents)", "class": "convention"}
+  ],
+  "partitions": [
+    {"of": "functions programming languages serve",
+     "cells": ["writing (intent->code)", "reading/reviewing by non-authors", "verifying/testing against spec", "diffing/maintaining over time", "contracting between independent parties", "teaching/transmitting technique"],
+     "disjoint_argument": "each cell is a distinct activity performed by a distinct role at a distinct time in the lifecycle",
+     "exhaustive_argument": "derived from the software lifecycle stages (create, review, verify, maintain, integrate, train); no lifecycle stage lacks a cell"}
+  ],
+  "derivations": [
+    {"id": "D1", "text": "If AI agents become the dominant intent-holders, the writing interface should be re-derived for them", "from": ["A1", "A2", "A4"], "quantifier": "most"},
+    {"id": "D2", "text": "The WRITING function of languages is substitutable by direct generation for the tasks where A3 holds", "from": ["A3", "D1"], "quantifier": "some"},
+    {"id": "D3", "text": "High-level languages lose their monopoly on the writing function; they persist where the other five functions dominate", "from": ["D2", "A5"], "quantifier": "most", "justification": "scoped claim: only the writing cell is substituted; remaining cells are addressed in the replacement mapping"}
+  ],
+  "replacements": [
+    {"replaces": "programming languages",
+     "functions": ["writing (intent->code)", "reading/reviewing by non-authors", "verifying/testing against spec", "diffing/maintaining over time", "contracting between independent parties", "teaching/transmitting technique"],
+     "mapping": {
+       "writing (intent->code)": "covered for tasks in A3's measured range; expands with capability",
+       "reading/reviewing by non-authors": "UNCOVERED: machine code is not reviewable by humans or cheaply by other agents; some legible intermediate representation is still required",
+       "verifying/testing against spec": "UNCOVERED: verification cost dominates writing cost; languages/type systems ARE verification tooling",
+       "diffing/maintaining over time": "UNCOVERED: meaningful diffs require stable, structured representations",
+       "contracting between independent parties": "UNCOVERED: two organizations' agents need a shared, constrained formalism -- that IS a programming language by another name",
+       "teaching/transmitting technique": "covered partially: agents transmit technique model-to-model, but human oversight roles still train on legible code"
+     }}
+  ],
+  "conclusions": ["D3"]
+}

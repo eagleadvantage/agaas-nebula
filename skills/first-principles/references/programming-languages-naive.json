@@ -1,0 +1,13 @@
+{
+  "_comment": "The viral-video version of the argument, as actually stated. fp_check FAILS it -- this file exists to show exactly where first-principles-flavored reasoning smuggles its assumptions.",
+  "universe": "",
+  "axioms": [
+    {"id": "A1", "text": "Programming languages were made so humans could avoid writing machine language", "class": "measured-fact"},
+    {"id": "A2", "text": "AI agents can convert natural language to machine language", "class": "measured-fact", "falsifiable_by": "observed: models emit assembly/bytecode for some tasks", "quantifier": "some"}
+  ],
+  "derivations": [
+    {"id": "D1", "text": "AI agents can write ALL software directly in machine language", "from": ["A2"], "quantifier": "all"},
+    {"id": "D2", "text": "Programming languages are therefore pure friction and will disappear", "from": ["A1", "D1"], "quantifier": "all"}
+  ],
+  "conclusions": ["D2"]
+}

@@ -1,0 +1,31 @@
+{
+  "_doc": "Copy to config/model-router.json and edit. Logic references a work CLASS (REASONING, CODE, BULK, ...), never a model name -- so changing a model is a one-line edit here, never a code change. Three ready-made profiles below: pick ONE as your active config, or mix. Model ids are ILLUSTRATIVE placeholders -- replace with whatever is current and available to you. Brand neutrality is the law: no vendor is permanent.",
+
+  "_active_profile_hint": "Set your real config to the profile matching your hardware. LOCAL_ONLY needs zero API keys.",
+
+  "PROFILE_LOCAL_ONLY": {
+    "_when": "Strong hardware. Runs fully offline via Ollama. Zero API keys, zero per-token cost, full privacy. Reserve your biggest local model for REASONING, a small fast one for BULK.",
+    "REASONING": { "primary": "ollama/<your-largest-local-model>", "fallbacks": ["ollama/<smaller-local>"] },
+    "CODE":      { "primary": "ollama/<your-local-coding-model>",  "fallbacks": ["ollama/<your-largest-local-model>"] },
+    "BULK":      { "primary": "ollama/<small-fast-local>",         "fallbacks": ["ollama/<your-largest-local-model>"] },
+    "HEARTBEAT": { "primary": "ollama/<small-fast-local>",         "fallbacks": [] }
+  },
+
+  "PROFILE_CLOUD": {
+    "_when": "No strong local box. Direct provider keys preferred when you hold them (cheaper, lower latency); an aggregator key for breadth. Fill .env with only the providers you use.",
+    "REASONING": { "primary": "<strong-cloud-reasoning-model>", "fallbacks": ["<second-vendor-strong-model>"] },
+    "CODE":      { "primary": "<strong-cloud-coding-model>",    "fallbacks": ["<aggregator>/auto"] },
+    "BULK":      { "primary": "<cheap-cloud-model>",            "fallbacks": ["<second-cheap-model>"] },
+    "HEARTBEAT": { "primary": "<cheap-fast-cloud-model>",       "fallbacks": [] }
+  },
+
+  "PROFILE_MIXED": {
+    "_when": "The pragmatic default. Bulk/cheap work stays local or cheap; hard reasoning goes to a strong cloud model. Pay for intelligence only where it changes the answer.",
+    "REASONING": { "primary": "<strong-cloud-reasoning-model>", "fallbacks": ["ollama/<your-largest-local-model>"] },
+    "CODE":      { "primary": "<strong-cloud-coding-model>",    "fallbacks": ["ollama/<your-local-coding-model>"] },
+    "BULK":      { "primary": "ollama/<small-fast-local>",      "fallbacks": ["<cheap-cloud-model>"] },
+    "HEARTBEAT": { "primary": "ollama/<small-fast-local>",      "fallbacks": [] }
+  },
+
+  "_change_discipline": "New/cheaper model appears -> access-test it on YOUR real tasks (not a public benchmark) -> run the decision through the reasoning stack -> propose a one-line change here with evidence -> human approves. Never a silent swap, never a code rewrite. See doctrine/02-model-router.md."
+}
