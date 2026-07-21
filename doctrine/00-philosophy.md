@@ -49,6 +49,15 @@ until someone notices. Every loop gets a brake.
   institution, not a dependency on one clever assistant.
 - **The human is sovereign.** The system proposes; the human disposes on
   anything that matters. Autonomy is earned surface by surface, never assumed.
+- **Grounded in tooling, not just prose.** A skill or a rule that lives only
+  as words is a suggestion an agent can drift from. Wherever a principle CAN
+  be enforced by a script, a gate, or a check, it MUST be -- the prose then
+  points at the enforcer instead of standing alone. "Compute don't dump" has
+  a digest tool; "reason before deciding" has the reasoning ledger; "never
+  ship a leaked secret" has a secret scanner; a skill's post-ship rules have
+  a validator. Prose that cannot yet be tool-backed is a candidate for a tool,
+  not a resting state. This is the difference between doctrine that holds and
+  doctrine that erodes.
 
 ## How to know which phase you are in
 

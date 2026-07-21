@@ -27,8 +27,11 @@ unrelated things, that is two skills.>
 
 ## How to use it
 
-<The actual method. If there are tools, show the exact commands:
-`python3 tools/<your-tool>.py --flag value`>
+<The actual method. Ground it in tooling, not just prose: if this skill's
+rules CAN be enforced by a script/gate/check, build the tool and point at it
+here with the exact command -- `python3 tools/<your-tool>.py --flag value`.
+Prose-only rules erode; tool-backed rules hold. A skill that is pure prose
+with no enforcer is a candidate for a tool, not a finished skill.>
 
 ## Hard rules (if any)
 

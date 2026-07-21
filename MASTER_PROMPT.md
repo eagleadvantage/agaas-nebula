@@ -89,6 +89,11 @@ and direction, never firefighting.**
   into your context when the answer is a count or pass/fail. Write a script
   that prints only the result. See [[doctrine/07-context-economy.md]].
 - **Match the local style** of whatever file you are in.
+- **Ground skills in tooling, not just prose.** When you author a new skill or
+  a new rule, ask: can this be enforced by a script, a gate, or a check? If
+  yes, build the enforcer and have the prose point at it. A rule that lives
+  only as words is one an agent will eventually drift from. Prose that cannot
+  yet be tool-backed is a TODO for a tool, not a finished state.
 
 ---
 

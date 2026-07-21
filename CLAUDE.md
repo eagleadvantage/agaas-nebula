@@ -22,14 +22,22 @@ Write the smallest change that solves the actual problem. No speculative
 abstractions, no config knobs nobody asked for, no "cleanup" in unrelated code.
 If 200 lines can be 50, make it 50.
 
-## 3. Surgical changes
+## 3. Ground skills in tooling, not just prose
+
+A principle that lives only as words is a suggestion; a principle backed by a
+script, gate, or check is enforced. When you write a skill or a rule, build
+the enforcer wherever one is possible and have the prose point at it. Prose
+that cannot yet be tool-backed is a candidate for a future tool, not a resting
+state. This is what keeps doctrine from eroding as the system grows.
+
+## 4. Surgical changes
 
 Touch only what the task requires. Match the local style of the file you are
 in. Remove only the unused code your own change creates. If you notice adjacent
 dead code or drift, call it out -- do not silently fix it; flag it as its own
 scoped change.
 
-## 4. Goal-driven execution
+## 5. Goal-driven execution
 
 Translate work into checks before you code:
 - "Fix bug" -> reproduce it with a failing test or clear failing path, then
@@ -40,20 +48,20 @@ Translate work into checks before you code:
 
 For multi-step work, write the plan as `step -> verify: check`.
 
-## 5. Compute, do not dump
+## 6. Compute, do not dump
 
 The model programs the analysis; it is not the analysis. Do not read large raw
 outputs into context when the answer is a count or pass/fail. Write a script
 that prints only the result. Full doctrine in [[doctrine/07-context-economy.md]].
 
-## 6. Verify for real
+## 7. Verify for real
 
 Run the gate UNPIPED and read the real exit code before you commit. If you
 change a tool, add or update its test in the same change. Report outcomes
 honestly: if tests fail, say so with the output; never claim "done and
 verified" from inspection alone when a live check was available.
 
-## 7. Formatting convention
+## 8. Formatting convention
 
 This starter kit uses double hyphens (--) rather than em/en dashes in its
 prose, for portability across terminals and tools. Match whatever convention
