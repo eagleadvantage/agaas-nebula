@@ -1,0 +1,43 @@
+{
+  "name": "Webhook to Agent (template)",
+  "_doc": "Import into n8n. Pattern: an inbound webhook -> route on the payload in a Code node -> respond. The generic entry point for 'something happened, wake the right agent'. Replace the routing map with your own surfaces/agents.",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "your-inbound-event",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "name": "Inbound webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [ 240, 300 ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// Route the inbound event to the right agent/surface.\n// This is a DATA table, not code branches -- add a row per surface.\nconst body = $input.item.json.body || {};\nconst routes = {\n  'surface-a': 'agent-a',\n  'surface-b': 'agent-b'\n};\nconst surface = (body.surface || '').toLowerCase();\nconst agent = routes[surface] || 'default-agent';\nreturn [{ json: { agent, surface, payload: body } }];"
+      },
+      "name": "Route to agent",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [ 460, 300 ]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify({ status: 'routed', agent: $json.agent }) }}"
+      },
+      "name": "Respond",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1,
+      "position": [ 680, 300 ]
+    }
+  ],
+  "connections": {
+    "Inbound webhook": { "main": [ [ { "node": "Route to agent", "type": "main", "index": 0 } ] ] },
+    "Route to agent": { "main": [ [ { "node": "Respond", "type": "main", "index": 0 } ] ] }
+  },
+  "settings": {},
+  "active": false
+}

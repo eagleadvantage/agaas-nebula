@@ -34,8 +34,9 @@ That is it. Everything else the agent learns from the repo.
 | [`AGENTS.md`](AGENTS.md) | Operational source of truth: how agents boot, route, and behave. |
 | [`CLAUDE.md`](CLAUDE.md) | The thinking discipline (works for any capable coding agent, not just one vendor). |
 | `doctrine/` | The operating manual: philosophy, architecture, model router, agent design, PR pipeline, reasoning, loop engineering, context economy, security. |
-| `skills/` | Reusable capability packs. The **reasoning stack** (first-principles, socratic) is the crown jewel. `skill-creator/` teaches you to write your own. |
-| `tools/` | Runnable helpers, including the reasoning tools. |
+| `skills/` | **106 reusable capability packs** (see [`skills/INDEX.md`](skills/INDEX.md)) spanning reasoning, agent patterns, web automation (the full Firecrawl suite), RAG/knowledge search, security testing, engineering discipline (TDD, root-cause, code review), marketing/SEO, and more. The **reasoning stack** is the crown jewel; `skill-creator/` teaches you to write your own. |
+| `tools/` | **28 runnable helpers**: the reasoning tools, a secret scanner, skill-management utilities, validators, and agent-discipline tools. |
+| `n8n-workflows/` | Clean, importable workflow templates for the workflow-engine layer (scheduled digests, webhook-to-agent routing). |
 | `templates/` | Fill-in scaffolds: a new agent, a new skill, a channel bootstrap, a model-router config. |
 | `config/` | Example configuration to copy and adapt. |
 
@@ -58,7 +59,8 @@ That is it. Everything else the agent learns from the repo.
   set-theory / first-principles / socratic toolkit that makes the reasoning
   checkable.
 - **Nothing here is scripture.** Every name, agent, and model is a placeholder
-  for what fits you.
+  for what fits you. The skills are a curated, sanitized library -- keep the
+  ones you want, delete the rest, add your own.
 
 ## License
 

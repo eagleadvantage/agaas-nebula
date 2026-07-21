@@ -1,0 +1,110 @@
+# Skills Index
+
+106 reusable capability packs. Each is a folder with a `SKILL.md`. Point your agent at the ones a task needs; author your own with `skills/skill-creator/`.
+
+- **[agbenchmark-ci](./agbenchmark-ci/SKILL.md)** -- - Offline CI agent quality regression testing. Run a suite of agent tasks, measure pass rate / latency / cost, and detect regressions against a baseline. Use wh
+- **[agent-intelligence-scaffolds](./agent-intelligence-scaffolds/SKILL.md)** -- - **Version:** 1.0.0 **Maintainer:** WATCHER **Last updated:** 2026-05-06
+- **[agent-memory-patterns](./agent-memory-patterns/SKILL.md)** -- - Choose the right memory type and storage pattern for an agent task. Use when designing how an agent persists information across turns, sessions, or deployment
+- **[agent-native-platform-patterns](./agent-native-platform-patterns/SKILL.md)** -- - Study agent-native vertical platform architecture without enabling domain-risky actions. Use this skill when designing platforms with agent registration, Open
+- **[agent-observability-evaluation](./agent-observability-evaluation/SKILL.md)** -- - Instrument and evaluate agents and workflows in production. Use when deploying a new agent, n8n workflow, or recurring pipeline that will run unattended; when
+- **[agentic-protocols-mcp-a2a](./agentic-protocols-mcp-a2a/SKILL.md)** -- - Work with agentic protocols -- Model Context Protocol (MCP) and Agent-to-Agent (A2A) -- when building, consuming, or integrating external agent capabilities. 
+- **[agentmemory-integration](./agentmemory-integration/SKILL.md)** -- - Evaluate and govern the optional agentmemory external memory substrate for OpenClaw. Use this skill when comparing agentmemory against the native memory loop,
+- **[ai-system-prompts](./ai-system-prompts/SKILL.md)** -- - Reference library of real-world AI system prompts (Claude, ChatGPT, Gemini, Manus). Use when designing or refining system prompts for our own agents to unders
+- **[anti-runaway-loops](./anti-runaway-loops/SKILL.md)** -- - Design and implement four-layer runaway loop prevention (idempotency, atomic state, circuit breaker, invariant check). Use when building polling workflows, di
+- **[apple](./apple/SKILL.md)** -- - Route Apple-platform automation to the correct Apple sub-skill. Use when a task involves Apple Notes, Reminders, iMessage, Find My, or related Apple service w
+- **[atomic-file-writes](./atomic-file-writes/SKILL.md)** -- - Write files atomically using tempfile + fsync + os.replace pattern. Use when writing JSON, state files, or ledgers where partial writes must be impossible. Pr
+- **[autoresearch](./autoresearch/SKILL.md)** -- - Run autonomous goal-directed iteration using the autoresearch pattern. Use when a user invokes autoresearch modes, wants iterative improve-and-verify loops, o
+- **[bm25-knowledge-search](./bm25-knowledge-search/SKILL.md)** -- - Bm25 Knowledge Search skill.
+- **[centralized-constants](./centralized-constants/SKILL.md)** -- - Organize constants, timeouts, channel IDs, and config in a single canonical module. Use when building agents or tools with multiple entry points that need sha
+- **[channel-routing](./channel-routing/SKILL.md)** -- - The canonical architecture for how Slack channels map to agent identities and boot sequences. Use when creating a new channel, modifying an existing channel's
+- **[ci-quality-gates](./ci-quality-gates/SKILL.md)** -- - Design CI gates that are honest: required vs informational jobs, placeholder env for build-time constructors, result validation, and never a gate that is alwa
+- **[cline-diff-approval](./cline-diff-approval/SKILL.md)** -- - Cline Diff Approval skill.
+- **[code-diff-review](./code-diff-review/SKILL.md)** -- - Compute structured code diffs (Myers algorithm), parse SEARCH/REPLACE and ApplyPatch formats, and produce pre-apply visualizations for human review (Slack blo
+- **[cold-email](./cold-email/SKILL.md)** -- - Generate personalized cold email sequences for B2B outreach with research, value layering, and objection handling.
+- **[computer-use-e2e](./computer-use-e2e/SKILL.md)** -- - Computer Use E2E skill.
+- **[context-continuity](./context-continuity/SKILL.md)** -- - Manage context pressure, spawn subagents, and ensure silent session continuation. Use when context is filling up, when you need to spawn a subagent, or when r
+- **[context-economy](./context-economy/SKILL.md)** -- - Compute, don't dump. The workspace-native "think in code" discipline for keeping large tool/command/file output OUT of the context window, backed by a real to
+- **[context-engineering](./context-engineering/SKILL.md)** -- - Manage the agent context window as a living system, not a static prompt. Use when context is approaching limits, when agent behavior is degrading mid-session,
+- **[context-window-optimizer](./context-window-optimizer/SKILL.md)** -- - Optimize context windows by compacting, purging, or summarizing session history.
+- **[cve-lookup](./cve-lookup/SKILL.md)** -- - Look up CVE vulnerability details, CVSS scores, and remediation guidance.
+- **[deer-flow](./deer-flow/SKILL.md)** -- - Super-agent harness that orchestrates sub-agents, memory, and sandboxes for long-horizon tasks. Use when a task is too complex for a single agent, requires pa
+- **[dependency-mapper](./dependency-mapper/SKILL.md)** -- - Map dependencies between files, modules, services and generate dependency graphs.
+- **[diagnose](./diagnose/SKILL.md)** -- - Disciplined diagnosis loop for debugging and fixing issues. Use when a test fails, an error occurs, or a bug needs to be identified and resolved.
+- **[env-var-loader](./env-var-loader/SKILL.md)** -- - Load and manage environment variables from .env files and system configuration.
+- **[evidence-over-prose](./evidence-over-prose/SKILL.md)** -- - Trust recorded ground truth over self-reports -- agents parrot stale docs, models hallucinate their own names, wrappers misjudge success. Use when auditing ag
+- **[exa](./exa/SKILL.md)** -- - Search the web using Exa.ai for deep semantic understanding and quality results.
+- **[firecrawl](./firecrawl/SKILL.md)** -- - Crawl and scrape websites at scale using Firecrawl API for data extraction.
+- **[firecrawl-agent](./firecrawl-agent/SKILL.md)** -- - Autonomous agent for web crawling tasks using Firecrawl with planning and decision-making.
+- **[firecrawl-build-interact](./firecrawl-build-interact/SKILL.md)** -- - Use Firecrawl interaction mode to navigate and interact with dynamic web UIs.
+- **[firecrawl-build-onboarding](./firecrawl-build-onboarding/SKILL.md)** -- - Firecrawl onboarding and setup guide for first-time users.
+- **[firecrawl-build-scrape](./firecrawl-build-scrape/SKILL.md)** -- - Build and customize Firecrawl scraping jobs with schema definition and filtering.
+- **[firecrawl-build-search](./firecrawl-build-search/SKILL.md)** -- - Use Firecrawl search functionality to find and extract specific information from websites.
+- **[firecrawl-crawl](./firecrawl-crawl/SKILL.md)** -- - Perform basic website crawling operations using Firecrawl API.
+- **[firecrawl-discovery](./firecrawl-discovery/SKILL.md)** -- - Discover and map website structure using Firecrawl discovery features.
+- **[firecrawl-download](./firecrawl-download/SKILL.md)** -- - Download and process files from websites using Firecrawl.
+- **[firecrawl-extract](./firecrawl-extract/SKILL.md)** -- - Extract structured data from websites using Firecrawl with schema-based parsing.
+- **[firecrawl-integration](./firecrawl-integration/SKILL.md)** -- - Integrate Firecrawl into workflows and applications for automated web data pipelines.
+- **[firecrawl-interact](./firecrawl-interact/SKILL.md)** -- - Interactive mode for Firecrawl with manual control and real-time feedback.
+- **[firecrawl-map](./firecrawl-map/SKILL.md)** -- - Map and visualize website structure and content relationships using Firecrawl.
+- **[firecrawl-scrape](./firecrawl-scrape/SKILL.md)** -- - Scrape website content with Firecrawl for data extraction and processing.
+- **[firecrawl-search](./firecrawl-search/SKILL.md)** -- - Search across crawled web content using Firecrawl query capabilities.
+- **[first-principles](./first-principles/SKILL.md)** -- - Constructive reasoning engine: decompose any contested claim or system-critical decision to axioms and rebuild it as a machine-checkable derivation ledger, wi
+- **[first-principles-decisions](./first-principles-decisions/SKILL.md)** -- - Make system-critical decisions by solving the stated objective function with evidence -- constraints first, candidates priced, sentiment banned. Use when choo
+- **[free-programming-books](./free-programming-books/SKILL.md)** -- - Reference index of 388k+ free programming books, courses, cheat sheets, interactive tutorials, and podcasts across all languages and technologies. Use when an
+- **[friction-pattern-monitor](./friction-pattern-monitor/SKILL.md)** -- - Scan workspace memory logs for recurring friction patterns (timeouts, hangs, stuck states, errors, retries) and produce a triage report grouped by likely skil
+- **[github](./github/SKILL.md)** -- - Standardized workflow for interacting with GitHub repositories, handling large commits, resolving push timeouts, and preventing workspace registry drift. Use 
+- **[gitnexus](./gitnexus/SKILL.md)** -- - Build a knowledge graph of any codebase and expose 16 MCP tools for\ \ deep code intelligence \u2014 dependency tracing, impact analysis, debugging,\ \ refact
+- **[governed-stealth-browser](./governed-stealth-browser/SKILL.md)** -- - Govern exceptional stealth-browser or anti-detection automation requests. Use this skill only when a user explicitly asks about CloakBrowser-like browser back
+- **[grill-with-docs](./grill-with-docs/SKILL.md)** -- - Align with agents and build shared language using documentation. Use when starting a new complex task or when an agent seems misaligned with the project's arc
+- **[human-in-the-loop-gates](./human-in-the-loop-gates/SKILL.md)** -- - Design and operate approval gates between an agent and a human. Use when an agent is about to take an irreversible or high-stakes action (public post, email s
+- **[hybrid-checkpoint-snapshots](./hybrid-checkpoint-snapshots/SKILL.md)** -- - Dual-layer persistence system combining git shadow repos with context-mode snapshots for ultra-fast workspace recovery and full task+state replay. Use for che
+- **[improve-codebase-architecture](./improve-codebase-architecture/SKILL.md)** -- - Systematically improve the architecture and quality of the codebase. Use when refactoring, addressing technical debt, or preparing for major new features.
+- **[incident-postmortem-writing](./incident-postmortem-writing/SKILL.md)** -- - Write post-mortems the fleet can execute on: causal chain, lessons as rules, and placement where future sessions will actually re-read them. Use after any pro
+- **[json-safe-file-writing](./json-safe-file-writing/SKILL.md)** -- - Write code, JSON, YAML, and markdown files safely without breaking the JSON serialization layer. Use when creating Python scripts, shell commands, workflow JS
+- **[llm-internals-curriculum](./llm-internals-curriculum/SKILL.md)** -- - Navigate LLM implementation fundamentals as a reference curriculum, especially tokenization, attention, GPT blocks, pretraining, finetuning, and evaluation. U
+- **[local-deep-research](./local-deep-research/SKILL.md)** -- - Run AI-powered deep research with encrypted local knowledge base, multi-source search (web, arXiv, PubMed, YouTube), and LangGraph agent strategy. Use when an
+- **[local-memory-tree](./local-memory-tree/SKILL.md)** -- - Design local-first memory trees inspired by OpenHuman patterns without copying the application. Use this skill when chunking markdown notes, building a SQLite
+- **[loop-engineering-sensors](./loop-engineering-sensors/SKILL.md)** -- - Design autonomous loops that can actually heal: every failure mode needs a sensor, every sensor needs a response ladder, every alert needs dedupe. Use when bu
+- **[marketing-skills](./marketing-skills/SKILL.md)** -- - coordinator's canonical marketing hub. Use for ANY marketing/growth task — content strategy, SEO (audit, programmatic, AI search), copywriting, landing-page C
+- **[meta-tool-governance](./meta-tool-governance/SKILL.md)** -- - Doctrine for reviewing and governing meta-tools within the workspace.
+- **[metacognition-agent-loop](./metacognition-agent-loop/SKILL.md)** -- - The core reasoning loop and self-audit discipline for all OpenClaw agents. Encodes the methodical task decomposition, skill-pull discipline, and pre-send self
+- **[metacognition-self-audit](./metacognition-self-audit/SKILL.md)** -- - Reason about your own reasoning before emitting output. Use when about to send a Slack message, merge a PR, commit a file change, or finalize any irreversible
+- **[model-routing-operations](./model-routing-operations/SKILL.md)** -- - Operate (not just believe in) the model-routing doctrine: change fleet models, add class-pinned personas, keep ids out of prose, pass the hourly audit. Use wh
+- **[obsidian](./obsidian/SKILL.md)** -- - Work with the local Obsidian vault and Ollama-powered note workflows. Use when querying notes, analyzing vault content, wiring Obsidian AI flows, or connectin
+- **[opensrc](./opensrc/SKILL.md)** -- - Fetch real source code for npm, PyPI, crates.io, and GitHub packages so ASA can read implementations before writing code. Use during CODE tasks when touching 
+- **[page-cro](./page-cro/SKILL.md)** -- - Analyze and optimize landing pages for conversion using CRO principles, layout recommendations, and audience psychology.
+- **[pageindex-rag](./pageindex-rag/SKILL.md)** -- - Reasoning-based RAG without vectors. Upload a document (PDF, DOCX, HTML) and ask complex multi-hop questions that vector search fails on. PageIndex uses LLM r
+- **[peekaboo](./peekaboo/SKILL.md)** -- - Drive visual macOS automation with Peekaboo when you need to see the UI before acting. Use for screenshot-based interaction, visible-state verification, nativ
+- **[platform-survival-doctrine](./platform-survival-doctrine/SKILL.md)** -- - Keep automated accounts alive on external platforms: warm-up ramps, link throttles, dual brakes, token health, and enforcement-cascade awareness. Use when lau
+- **[playwright](./playwright/SKILL.md)** -- - Use DOM-based Playwright automation for fast, structured web interaction. Trigger on form filling, s
+- **[quarkdown](./quarkdown/SKILL.md)** -- - Turing-complete Markdown typesetting that generates HTML, PDF, reveal.js slides, and paged.js books from a single source. Use when any agent needs to produce 
+- **[rag-anything](./rag-anything/SKILL.md)** -- - Index and query multimodal documents (PDFs, DOCX, PPTX, XLSX, images) using a local knowledge graph
+- **[react-code-quality](./react-code-quality/SKILL.md)** -- - Run read-only React, Next.js, Vite, or React Native diagnostics before accepting agent-authored frontend changes. Use this skill when reviewing React code, pr
+- **[root-cause-discipline](./root-cause-discipline/SKILL.md)** -- - Diagnose failures to their root -- assume stacked causes, verify at the source, and never ship a fix for the symptom you happened to see first. Use when debug
+- **[sales-enablement](./sales-enablement/SKILL.md)** -- - Create sales collateral, competitive intelligence, and discovery frameworks for sales teams to close deals faster.
+- **[security](./security/SKILL.md)** -- - Security operations for agents -- prompt injection defense (external content handling) and secrets/c
+- **[security-testing-framework](./security-testing-framework/SKILL.md)** -- - Framework for autonomous security testing with Shannon pentester. Use when testing code for vulnerab
+- **[self-healing-vendor-patches](./self-healing-vendor-patches/SKILL.md)** -- - Patch third-party/vendored packages so updates can't silently revert your fix: canonical copies, idempotent reapply at service start, version pins, loud alert
+- **[semantic-similarity-rating](./semantic-similarity-rating/SKILL.md)** -- Run LLM-based synthetic consumer research using Semantic Similarity Rating (SSR). Convert free-text LLM responses to realistic Likert-scale probability distribu
+- **[seo-audit](./seo-audit/SKILL.md)** -- - Audit landing pages and content for technical SEO, keyword opportunity, and on-page optimization recommendations.
+- **[session-state-persistence](./session-state-persistence/SKILL.md)** -- - Session State Persistence skill.
+- **[shannon-pentester](./shannon-pentester/SKILL.md)** -- - Autonomous AI pentester for web applications and APIs. Use when you need to analyze source code, identify attack vectors, and execute real exploits to prove v
+- **[skill-creator](./skill-creator/SKILL.md)** -- - Create new skills with canonical structure, metadata, and integration into the workspace. Use when capturing operational knowledge as a reusable skill, preven
+- **[skill-index](./skill-index/SKILL.md)** -- - The base index of skills available in the workspace.
+- **[slack-post](./slack-post/SKILL.md)** -- - Governed Slack POST for any fleet agent (incl. Paperclip personas). Routes through the sanctioned n8n `asa-tool-post-to-slack` webhook so every agent post is 
+- **[slack-read](./slack-read/SKILL.md)** -- - Read-only Slack access for any fleet agent (OpenClaw or Paperclip persona). List channels, read recent channel history, read a thread, or search -- to gather 
+- **[socratic-reasoner](./socratic-reasoner/SKILL.md)** -- - Detect logical fallacies, cognitive biases, and structural weaknesses in decisions, requirements, architecture, and UX designs. Uses the Socratic elenchus met
+- **[swarms-orchestration](./swarms-orchestration/SKILL.md)** -- - Production multi-agent topology patterns: sequential pipelines, concurrent parallel execution, hierarchical director/worker decomposition, spreadsheet fan-out
+- **[system-prompts](./system-prompts/SKILL.md)** -- - Use the CL4R1T4S reference library before writing any agent system prompt, SOUL.md, BOOT.md, or agen
+- **[tabular-ml](./tabular-ml/SKILL.md)** -- - Zero-shot tabular ML: train classifiers and regressors on structured data without feature engineering, produce SHAP explanations, and score new rows. Use for 
+- **[task-planning-decomposition](./task-planning-decomposition/SKILL.md)** -- - Break a complex goal into an ordered set of subtasks with structured output before execution. Use wh
+- **[tdd](./tdd/SKILL.md)** -- - Test-Driven Development (TDD) loop. Use when writing new code or modifying existing logic to ensure correctness and prevent regressions.
+- **[token-compression](./token-compression/SKILL.md)** -- - Compact markdown, scrape outputs, and long agent handoff text while preserving meaning and provenance. Use this skill when context pressure is high, when a br
+- **[tool-schema-design](./tool-schema-design/SKILL.md)** -- - Write tool schemas (name, description, parameters) that an LLM can actually use correctly. Use when
+- **[turboquant](./turboquant/SKILL.md)** -- - Run long-context local LLMs with 3.8x-6.4x KV cache compression on Apple Silicon using TurboQuant+ (
+- **[ux-auditor](./ux-auditor/SKILL.md)** -- - Run a production UI/UX, CRO, and SEO audit against the live Acme contracting websites using headless Playwright. Checks page load time, Core Web Vitals, criti
+- **[vercel](./vercel/SKILL.md)** -- - Vercel Engineering best practices and tools for React, Next.js, React Native, and Vercel platform de
+- **[vision-helpers](./vision-helpers/SKILL.md)** -- - GPT-4o-powered browser helpers that replicate the see-understand-click-verify loop, enabling agents to interact with any UI element using natural language ins
+- **[wandr-research-eval](./wandr-research-eval/SKILL.md)** -- - Evaluate the fleet's research capability against Perplexity's WANDR benchmark (github.com/perplexityai/wandr, Apache 2.0, released 2026-07-14). WANDR scores "
+- **[wiki-builder](./wiki-builder/SKILL.md)** -- - One-command LLM knowledge base scaffolding. Creates structured wikis with per-wiki config, prompt templates, and 7 flavors (research, paper, domain, product, 
+- **[workspace-management](./workspace-management/SKILL.md)** -- - Maintain the structural integrity of the OpenClaw workspace. Use when auditing directories, archiving stale files, fixing naming violations, or performing rou
