@@ -136,7 +136,7 @@ Default anchors (shown above) suit **purchase intent** scenarios. Customize by d
 5: "Love it; would definitely choose this design"
 ```
 
-### Dara Finance Product Messaging
+### Acme Finance Product Messaging
 ```
 1: "Not at all resonant with my financial situation"
 2: "Slightly resonant but misses key concerns"
@@ -267,7 +267,7 @@ See `references/n8n-workflow-design.md` for exact n8n workflow structure.
 ### 2. Product Concept Testing (SER, a-company)
 **Workflow:** Design concept → SSR with 20+ personas → ranking by mean intent → qualitative themes
 
-### 3. Messaging Validation (Dara Finance, a-company)
+### 3. Messaging Validation (Acme Finance, a-company)
 **Workflow:** Marketing message → SSR with customer personas → resonance distribution → refine messaging
 
 ### 4. Clinical Protocol Feedback (a-company Research)
