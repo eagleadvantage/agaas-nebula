@@ -94,7 +94,7 @@ Examples in our fleet:
 For the highest-stakes actions, the agent surfaces the decision on a separate channel or requires confirmation via a different modality (e.g., phone call, face-to-face).
 
 Examples in our fleet:
-- Any decision touching Dara Finance data (hard-gated, strategic thinking only in workspace -- never acts)
+- Any decision touching Acme Finance data (hard-gated, strategic thinking only in workspace -- never acts)
 - Any payment execution (not auto-done, ever)
 
 ## The draft-only pattern

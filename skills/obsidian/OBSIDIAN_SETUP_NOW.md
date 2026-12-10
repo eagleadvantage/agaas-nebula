@@ -140,7 +140,7 @@ This is the magic one. You ask questions about YOUR notes.
 
 5. Press Enter
 
-**What should happen:** Gemma reads USER.md, finds the company list, and returns all 8: Acme Co, a-company contracting, Dara Finance, Eagle Advantage, World Eagle, a-company Research, a company, personal-os.
+**What should happen:** Gemma reads USER.md, finds the company list, and returns all 8: Acme Co, a-company contracting, Acme Finance, Eagle Advantage, Summit Ventures, a-company Research, a company, personal-os.
 
 If it gets them right -- you are done with Obsidian. Victory.
 

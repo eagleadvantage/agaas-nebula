@@ -30,7 +30,7 @@ This is a reference for AUDIT -- when designing a new agent or workflow, walk th
 **Examples in our context:**
 - An agent with broad GitHub scope tokens getting redirected to push to the wrong repo
 - SSH credentials leaking into a tool response that an agent then quotes publicly
-- Dara Finance-adjacent systems touched from a session that should have no Dara exposure
+- Acme Finance-adjacent systems touched from a session that should have no Dara exposure
 
 **Mitigations (fleet-specific):**
 - Need-to-know credential scoping: agents get the minimum token scope, not fleet-wide tokens.
