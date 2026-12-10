@@ -89,9 +89,9 @@ Banned moves:
 
 The fix, on a real sentence:
 
-> **Before:** "Two rules that never bend: customer balances never fund the float (money transmitter rules require it), and we do not hedge with instruments."
+> **Before:** "Two rules that never bend: we never deploy on Fridays (weekend incidents are hard to staff), and we never ship without a rollback plan."
 
-> **After:** "We never fund the float with customer balances; money transmitter rules require that. We also do not hedge with instruments, because naira NDFs cost 100 to 500bps at our size and the futures market is dormant. We manage the risk with speed instead."
+> **After:** "We do not deploy on Fridays, because an incident over the weekend is hard to staff. We also do not ship without a rollback plan, so we can undo a bad release in minutes."
 
 The test: read it out loud. If I would not say the sentence to a colleague, rewrite it until I would.
 
